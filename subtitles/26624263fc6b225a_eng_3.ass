@@ -1,0 +1,403 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.66,0:00:15.21,Default,,0,0,0,,- [Japanese rock theme music playing]\N- [lyrics in Japanese]
+Dialogue: 0,0:01:27.82,0:01:30.74,Default,,0,0,0,,[in English] ♪ {\i1}Don't be, be, be afraid {\i0}♪
+Dialogue: 0,0:01:31.36,0:01:35.49,Default,,0,0,0,,{\i1}♪ Don't be, be, be, be, be afraid ♪{\i0}
+Dialogue: 0,0:01:35.57,0:01:41.03,Default,,0,0,0,,BAKI-DOU: THE INVINCIBLE SAMURAI
+Dialogue: 0,0:01:43.79,0:01:47.04,Default,,0,0,0,,[Musashi] I also crave that success\Nin the modern world!
+Dialogue: 0,0:01:47.13,0:01:48.92,Default,,0,0,0,,[dramatic music sting]
+Dialogue: 0,0:01:52.88,0:01:54.38,Default,,0,0,0,,- [slicing]\N[metallic thunk]
+Dialogue: 0,0:01:55.39,0:01:56.31,Default,,0,0,0,,Hmm?
+Dialogue: 0,0:01:56.89,0:01:58.31,Default,,0,0,0,,[Tokugawa] {\i1}He… he… he cut him?{\i0}
+Dialogue: 0,0:02:05.44,0:02:08.53,Default,,0,0,0,,Well now, isn't that something!
+Dialogue: 0,0:02:09.15,0:02:12.57,Default,,0,0,0,,That body of yours is surprisingly firm.
+Dialogue: 0,0:02:12.65,0:02:15.32,Default,,0,0,0,,It didn't feel like\Nit was made of flesh and blood.
+Dialogue: 0,0:02:16.20,0:02:18.04,Default,,0,0,0,,{\i1}No, it felt more like hitting armor,{\i0}
+Dialogue: 0,0:02:18.12,0:02:19.58,Default,,0,0,0,,{\i1}a full suit of it too.{\i0}
+Dialogue: 0,0:02:20.49,0:02:22.33,Default,,0,0,0,,{\i1}My blade didn't penetrate.{\i0}
+Dialogue: 0,0:02:22.91,0:02:25.91,Default,,0,0,0,,And there's many a man\Nwho've fallen to that slash.
+Dialogue: 0,0:02:26.42,0:02:30.34,Default,,0,0,0,,{\i1}This is the first time I've not been able{\i0}\N{\i1}to sever the collarbone.{\i0}
+Dialogue: 0,0:02:30.42,0:02:31.59,Default,,0,0,0,,[Yujiro chuckles]
+Dialogue: 0,0:02:33.09,0:02:35.09,Default,,0,0,0,,That was disappointing.
+Dialogue: 0,0:02:35.18,0:02:36.60,Default,,0,0,0,,[dramatic music sting]
+Dialogue: 0,0:02:37.93,0:02:40.73,Default,,0,0,0,,You didn't even bother drawing your sword,
+Dialogue: 0,0:02:40.81,0:02:43.77,Default,,0,0,0,,but you're surprised\Nyou can't cut through my flesh?
+Dialogue: 0,0:02:44.44,0:02:47.19,Default,,0,0,0,,Is it swordplay or wordplay?
+Dialogue: 0,0:02:49.19,0:02:50.11,Default,,0,0,0,,[glass shattering]
+Dialogue: 0,0:02:53.19,0:02:54.61,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:02:58.78,0:03:00.12,Default,,0,0,0,,Mitsunari.
+Dialogue: 0,0:03:00.20,0:03:03.62,Default,,0,0,0,,Can you bring him a sword?\NI can tell he wants one.
+Dialogue: 0,0:03:06.21,0:03:07.88,Default,,0,0,0,,- [dramatic music sting]\N- [Musashi] Hmm.
+Dialogue: 0,0:03:07.96,0:03:10.63,Default,,0,0,0,,A kind gesture from a strong man.
+Dialogue: 0,0:03:10.71,0:03:12.34,Default,,0,0,0,,[tense music playing]
+Dialogue: 0,0:03:14.22,0:03:16.26,Default,,0,0,0,,[unsettling battle music playing]
+Dialogue: 0,0:03:18.05,0:03:20.34,Default,,0,0,0,,Feels nice to be properly armed again.
+Dialogue: 0,0:03:21.35,0:03:23.19,Default,,0,0,0,,Very nice indeed.
+Dialogue: 0,0:03:23.85,0:03:25.60,Default,,0,0,0,,[Tokugawa] Oh…
+Dialogue: 0,0:03:32.69,0:03:33.52,Default,,0,0,0,,Hmm?
+Dialogue: 0,0:03:36.11,0:03:37.78,Default,,0,0,0,,Oh!
+Dialogue: 0,0:03:37.86,0:03:39.28,Default,,0,0,0,,You're brash!
+Dialogue: 0,0:03:39.37,0:03:41.04,Default,,0,0,0,,[Tokugawa] Oh!
+Dialogue: 0,0:03:43.83,0:03:44.79,Default,,0,0,0,,Miyamoto,
+Dialogue: 0,0:03:46.25,0:03:47.54,Default,,0,0,0,,don't get cocky.
+Dialogue: 0,0:03:52.13,0:03:54.30,Default,,0,0,0,,[gravel clattering]
+Dialogue: 0,0:03:55.38,0:03:56.80,Default,,0,0,0,,Oh!
+Dialogue: 0,0:04:09.14,0:04:10.27,Default,,0,0,0,,[Yujiro grunts]
+Dialogue: 0,0:04:10.35,0:04:12.56,Default,,0,0,0,,[air whooshing]
+Dialogue: 0,0:04:14.15,0:04:16.07,Default,,0,0,0,,[tense battle music continues]
+Dialogue: 0,0:04:18.65,0:04:19.90,Default,,0,0,0,,[Musashi] Oh…
+Dialogue: 0,0:04:20.41,0:04:22.12,Default,,0,0,0,,Look at that.
+Dialogue: 0,0:04:22.20,0:04:26.33,Default,,0,0,0,,I was close to wandering with the dead,\Nbut with no memory of being struck.
+Dialogue: 0,0:04:27.25,0:04:31.34,Default,,0,0,0,,The martial artists of the modern world\Nhave taught me an important lesson.
+Dialogue: 0,0:04:32.17,0:04:36.34,Default,,0,0,0,,They possess a state of mind only reached\Nwith the absence of swords.
+Dialogue: 0,0:04:36.42,0:04:39.84,Default,,0,0,0,,{\i1}Fists can reach{\i0}\N{\i1}the lethal level of a blade.{\i0}
+Dialogue: 0,0:04:40.72,0:04:41.60,Default,,0,0,0,,However…
+Dialogue: 0,0:04:43.22,0:04:44.10,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:04:44.81,0:04:47.86,Default,,0,0,0,,{\an8}…the "sword of Musashi"\Nis not just any blade.
+Dialogue: 0,0:04:47.93,0:04:49.60,Default,,0,0,0,,[Yujiro snarls]
+Dialogue: 0,0:04:49.69,0:04:52.36,Default,,0,0,0,,[Musashi] Let's see how strong you are!\NHold on tight!
+Dialogue: 0,0:04:52.44,0:04:53.86,Default,,0,0,0,,[cracking boom]
+Dialogue: 0,0:04:53.94,0:04:54.94,Default,,0,0,0,,[Musashi grunts]
+Dialogue: 0,0:05:00.20,0:05:02.45,Default,,0,0,0,,[narrator] {\i1}The Ogre grabbed the sword.{\i0}
+Dialogue: 0,0:05:02.53,0:05:03.87,Default,,0,0,0,,{\an8}Don't let go!
+Dialogue: 0,0:05:03.95,0:05:05.83,Default,,0,0,0,,{\an8}[narrator] {\i1}But he got hold of the blade.{\i0}
+Dialogue: 0,0:05:05.91,0:05:09.62,Default,,0,0,0,,{\i1}The one gripping the hilt{\i0}\N{\i1}was Musashi Miyamoto.{\i0}
+Dialogue: 0,0:05:09.71,0:05:11.38,Default,,0,0,0,,[shocked gasping]
+Dialogue: 0,0:05:11.46,0:05:13.13,Default,,0,0,0,,[Musashi grunts loudly]
+Dialogue: 0,0:05:16.21,0:05:17.13,Default,,0,0,0,,[Musashi grunts]
+Dialogue: 0,0:05:18.46,0:05:21.13,Default,,0,0,0,,- [dramatic music playing]\N- [Yujiro] Hmm?
+Dialogue: 0,0:05:22.89,0:05:24.14,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:05:24.22,0:05:25.89,Default,,0,0,0,,{\an8}Not already?
+Dialogue: 0,0:05:26.64,0:05:28.64,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:05:28.72,0:05:32.14,Default,,0,0,0,,You have a particular talent\Nfor not holding back.
+Dialogue: 0,0:05:32.23,0:05:34.90,Default,,0,0,0,,He's using Niten Ichi-ryu this early.
+Dialogue: 0,0:05:35.48,0:05:36.65,Default,,0,0,0,,I like that.
+Dialogue: 0,0:05:37.52,0:05:39.98,Default,,0,0,0,,[narrator] {\i1}Standing face to face{\i0}\N{\i1}with a man like this{\i0}
+Dialogue: 0,0:05:40.07,0:05:41.99,Default,,0,0,0,,{\i1}demands you hold nothing back.{\i0}
+Dialogue: 0,0:05:42.49,0:05:44.41,Default,,0,0,0,,[unsettling music playing]
+Dialogue: 0,0:05:47.49,0:05:48.78,Default,,0,0,0,,[chattering excitedly]
+Dialogue: 0,0:05:48.87,0:05:51.16,Default,,0,0,0,,I just can't contain myself!
+Dialogue: 0,0:05:54.00,0:05:55.67,Default,,0,0,0,,It's so exciting!
+Dialogue: 0,0:05:58.96,0:06:00.92,Default,,0,0,0,,[narrator] {\i1}To meet every attack head-on{\i0}
+Dialogue: 0,0:06:01.01,0:06:03.18,Default,,0,0,0,,{\i1}and crush it in its tracks,{\i0}
+Dialogue: 0,0:06:04.76,0:06:09.26,Default,,0,0,0,,{\i1}that approach became synonymous{\i0}\N{\i1}with the "strongest creature alive."{\i0}
+Dialogue: 0,0:06:09.77,0:06:11.27,Default,,0,0,0,,{\i1}It was his legacy.{\i0}
+Dialogue: 0,0:06:12.31,0:06:15.19,Default,,0,0,0,,{\i1}When was the last time{\i0}\N{\i1}he had dodged anything?{\i0}
+Dialogue: 0,0:06:17.77,0:06:19.19,Default,,0,0,0,,[Tokugawa] {\i1}Look at their auras!{\i0}
+Dialogue: 0,0:06:19.78,0:06:22.70,Default,,0,0,0,,{\i1}Is there an apt analogy{\i0}\N{\i1}for this deathly energy?{\i0}
+Dialogue: 0,0:06:23.28,0:06:26.20,Default,,0,0,0,,{\i1}Two fearsome kings of beasts{\i0}\N{\i1}in a standoff?{\i0}
+Dialogue: 0,0:06:26.82,0:06:28.95,Default,,0,0,0,,{\i1}Perhaps a tiger and a dragon?{\i0}
+Dialogue: 0,0:06:29.03,0:06:31.45,Default,,0,0,0,,{\i1}No, that still doesn't do it justice.{\i0}
+Dialogue: 0,0:06:32.04,0:06:33.96,Default,,0,0,0,,{\i1}Those don't even come close.{\i0}
+Dialogue: 0,0:06:34.54,0:06:37.96,Default,,0,0,0,,{\i1}I could try all day, but the truth is,{\i0}\N{\i1}when it comes to strength,{\i0}
+Dialogue: 0,0:06:38.54,0:06:43.96,Default,,0,0,0,,{\i1}these two great men standing before me{\i0}\N{\i1}are utterly unmatched in this world!{\i0}
+Dialogue: 0,0:06:44.05,0:06:45.55,Default,,0,0,0,,{\i1}I'm sure of it!{\i0}
+Dialogue: 0,0:06:46.30,0:06:49.72,Default,,0,0,0,,{\i1}Lions, dragons, tigers,{\i0}
+Dialogue: 0,0:06:49.81,0:06:53.86,Default,,0,0,0,,{\i1}none of them could defeat{\i0}\N{\i1}either of these powerful fighters.{\i0}
+Dialogue: 0,0:06:53.93,0:06:57.56,Default,,0,0,0,,[narrator] {\i1}Musashi went limp,{\i0}\N{\i1}letting the strength drain from his body,{\i0}
+Dialogue: 0,0:06:57.65,0:07:01.11,Default,,0,0,0,,{\i1}and with that acceleration,{\i0}\N{\i1}he pushed off from his heel,{\i0}
+Dialogue: 0,0:07:01.69,0:07:04.73,Default,,0,0,0,,{\i1}and directed his momentum{\i0}\N{\i1}towards his opponent,{\i0}
+Dialogue: 0,0:07:04.82,0:07:07.24,Default,,0,0,0,,{\i1}closing the distance in a blink.{\i0}
+Dialogue: 0,0:07:08.20,0:07:10.66,Default,,0,0,0,,{\i1}Using the full length of his blade,{\i0}
+Dialogue: 0,0:07:11.20,0:07:14.25,Default,,0,0,0,,{\i1}he directed his slash{\i0}\N{\i1}at a vital vulnerability.{\i0}
+Dialogue: 0,0:07:14.91,0:07:17.25,Default,,0,0,0,,{\i1}But Yujiro could see it coming,{\i0}
+Dialogue: 0,0:07:17.33,0:07:22.25,Default,,0,0,0,,{\i1}and he understood all of this{\i0}\N{\i1}in less than 0.000 seconds.{\i0}
+Dialogue: 0,0:07:22.34,0:07:24.26,Default,,0,0,0,,[bones crunching]
+Dialogue: 0,0:07:24.34,0:07:27.14,Default,,0,0,0,,Look at those\Nwell-trained wrists of yours.
+Dialogue: 0,0:07:28.59,0:07:30.01,Default,,0,0,0,,- [impact thudding]\N- [Musashi groans]
+Dialogue: 0,0:07:30.10,0:07:31.64,Default,,0,0,0,,[tense music intensifies]
+Dialogue: 0,0:07:33.72,0:07:35.18,Default,,0,0,0,,[pained grunting]
+Dialogue: 0,0:07:36.64,0:07:38.02,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:07:39.35,0:07:41.27,Default,,0,0,0,,[sword slicing]
+Dialogue: 0,0:07:41.36,0:07:42.53,Default,,0,0,0,,[flesh squelching]
+Dialogue: 0,0:07:45.90,0:07:50.03,Default,,0,0,0,,[narrator] {\i1}Even if he lost consciousness,{\i0}\N{\i1}Musashi would never let go of his swords.{\i0}
+Dialogue: 0,0:07:52.12,0:07:54.04,Default,,0,0,0,,{\i1}But it was pain{\i0}\N{\i1}that tore them from him now.{\i0}
+Dialogue: 0,0:07:54.12,0:07:57.04,Default,,0,0,0,,{\i1}Unlike anything he had ever experienced.{\i0}
+Dialogue: 0,0:07:57.62,0:08:00.04,Default,,0,0,0,,{\i1}Not even the throes of war could compare.{\i0}
+Dialogue: 0,0:08:00.13,0:08:01.42,Default,,0,0,0,,[Tokugawa] {\i1}Huh?!{\i0}
+Dialogue: 0,0:08:01.50,0:08:02.42,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:08:02.50,0:08:03.79,Default,,0,0,0,,{\i1}It's over!{\i0}
+Dialogue: 0,0:08:05.13,0:08:06.13,Default,,0,0,0,,Huh?
+Dialogue: 0,0:08:06.63,0:08:08.05,Default,,0,0,0,,[gravel crunching]
+Dialogue: 0,0:08:08.13,0:08:09.01,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:08:09.09,0:08:10.55,Default,,0,0,0,,[narrator] {\i1}In the midst of his agony,{\i0}
+Dialogue: 0,0:08:11.55,0:08:15.05,Default,,0,0,0,,{\i1}an unprompted thought sprouted{\i0}\N{\i1}in Musashi's mind.{\i0}
+Dialogue: 0,0:08:15.14,0:08:16.56,Default,,0,0,0,,[Tokugawa] {\i1}Or maybe not.{\i0}
+Dialogue: 0,0:08:17.27,0:08:18.56,Default,,0,0,0,,[Musashi] {\i1}It's almost ready.{\i0}
+Dialogue: 0,0:08:19.60,0:08:23.02,Default,,0,0,0,,{\i1}The secret technique{\i0}\N{\i1}that I was developing in Higo.{\i0}
+Dialogue: 0,0:08:24.19,0:08:26.07,Default,,0,0,0,,[Tokugawa] {\i1}It's not over yet.{\i0}
+Dialogue: 0,0:08:26.82,0:08:28.32,Default,,0,0,0,,Impressive strength.
+Dialogue: 0,0:08:29.45,0:08:31.04,Default,,0,0,0,,May I ask for your name?
+Dialogue: 0,0:08:31.66,0:08:34.41,Default,,0,0,0,,{\i1}I can't think of anyone better{\i0}\N{\i1}to try it on.{\i0}
+Dialogue: 0,0:08:35.20,0:08:36.12,Default,,0,0,0,,SWORD
+Dialogue: 0,0:08:36.20,0:08:39.37,Default,,0,0,0,,[narrator] {\i1}Standard script evolved{\i0}\N{\i1}into semi-cursive script.{\i0}
+Dialogue: 0,0:08:39.92,0:08:41.96,Default,,0,0,0,,{\i1}That in turn became cursive script.{\i0}
+Dialogue: 0,0:08:42.63,0:08:46.47,Default,,0,0,0,,{\i1}So then, what is that equivalency{\i0}\N{\i1}in swordsmanship?{\i0}
+Dialogue: 0,0:08:47.55,0:08:50.72,Default,,0,0,0,,{\i1}And… what is its evolution?{\i0}
+Dialogue: 0,0:08:50.80,0:08:52.22,Default,,0,0,0,,MUSASHI MIYAMOTO\N58 YEARS OLD
+Dialogue: 0,0:08:59.31,0:09:00.35,Default,,0,0,0,,Oh{\i1}…{\i0}
+Dialogue: 0,0:09:00.94,0:09:02.73,Default,,0,0,0,,{\i1}He's 58 years old,{\i0}
+Dialogue: 0,0:09:02.81,0:09:06.73,Default,,0,0,0,,{\i1}but even in his old age, he still has{\i0}\N{\i1}such an intimidating presence.{\i0}
+Dialogue: 0,0:09:07.32,0:09:11.24,Default,,0,0,0,,{\i1}It's almost as if he were wielding{\i0}\N{\i1}his long and short swords.{\i0}
+Dialogue: 0,0:09:12.45,0:09:15.00,Default,,0,0,0,,[Musashi] It's not like\NI can cut you down,
+Dialogue: 0,0:09:15.66,0:09:17.75,Default,,0,0,0,,so why are you hesitating?
+Dialogue: 0,0:09:17.83,0:09:18.83,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:09:19.83,0:09:20.75,Default,,0,0,0,,[man] Now!
+Dialogue: 0,0:09:22.08,0:09:24.00,Default,,0,0,0,,[gasps] {\i1}What? When did he?!{\i0}
+Dialogue: 0,0:09:24.08,0:09:25.50,Default,,0,0,0,,[all gasping]
+Dialogue: 0,0:09:26.59,0:09:27.76,Default,,0,0,0,,First here.
+Dialogue: 0,0:09:27.84,0:09:29.51,Default,,0,0,0,,Then here. Stab here.
+Dialogue: 0,0:09:29.59,0:09:32.76,Default,,0,0,0,,- Slash, slash, slash, slash.\N- [pained grunting]
+Dialogue: 0,0:09:33.47,0:09:34.51,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:09:35.35,0:09:37.52,Default,,0,0,0,,[man wailing softly]
+Dialogue: 0,0:09:38.60,0:09:39.81,Default,,0,0,0,,[gasps loudly]
+Dialogue: 0,0:09:41.39,0:09:43.02,Default,,0,0,0,,- Now you're in pieces.\N- [gasps]
+Dialogue: 0,0:09:43.69,0:09:44.52,Default,,0,0,0,,I am?
+Dialogue: 0,0:09:44.61,0:09:47.28,Default,,0,0,0,,- [confused muttering]\N- [Musashi] Continue your practice.
+Dialogue: 0,0:09:47.36,0:09:49.78,Default,,0,0,0,,[men whispering]
+Dialogue: 0,0:09:50.44,0:09:52.03,Default,,0,0,0,,[Musashi] I'm getting close.
+Dialogue: 0,0:09:53.74,0:09:55.66,Default,,0,0,0,,- [gasps]\N- Getting close?
+Dialogue: 0,0:09:55.74,0:09:57.53,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:09:57.62,0:10:01.67,Default,,0,0,0,,Master seems to be taking up his swords\Nless and less as time goes on.
+Dialogue: 0,0:10:01.75,0:10:03.46,Default,,0,0,0,,It's almost spring again,
+Dialogue: 0,0:10:03.54,0:10:06.67,Default,,0,0,0,,and yet I don't think\Nhe's picked them up even once all year.
+Dialogue: 0,0:10:09.76,0:10:11.89,Default,,0,0,0,,[Musashi] {\i1}What lies beyond cursive script?{\i0}
+Dialogue: 0,0:10:11.97,0:10:13.68,Default,,0,0,0,,{\i1}And what lies beyond that?{\i0}
+Dialogue: 0,0:10:14.68,0:10:17.06,Default,,0,0,0,,{\i1}It began with me writing{\i0}\N{\i1}on paper every day.{\i0}
+Dialogue: 0,0:10:18.01,0:10:20.05,Default,,0,0,0,,{\i1}Entire days spent writing,{\i0}
+Dialogue: 0,0:10:20.14,0:10:24.06,Default,,0,0,0,,{\i1}until eventually I began writing{\i0}\N{\i1}not on paper, but in my head.{\i0}
+Dialogue: 0,0:10:24.65,0:10:27.07,Default,,0,0,0,,{\i1}Entire days spent writing in my head.{\i0}
+Dialogue: 0,0:10:28.15,0:10:30.57,Default,,0,0,0,,{\i1}So much so that when I looked at a wall,{\i0}
+Dialogue: 0,0:10:31.40,0:10:33.32,Default,,0,0,0,,{\i1}I envisioned the writing on it.{\i0}
+Dialogue: 0,0:10:34.20,0:10:35.83,Default,,0,0,0,,{\i1}When I gazed at a waterfall,{\i0}
+Dialogue: 0,0:10:36.49,0:10:38.58,Default,,0,0,0,,{\i1}I conjured the words to write on it.{\i0}
+Dialogue: 0,0:10:38.66,0:10:40.37,Default,,0,0,0,,[intriguing music playing]
+Dialogue: 0,0:10:42.16,0:10:44.08,Default,,0,0,0,,[Musashi] {\i1}Even the great arc of the sky{\i0}
+Dialogue: 0,0:10:44.71,0:10:47.34,Default,,0,0,0,,{\i1}became a surface for my brush to trace.{\i0}
+Dialogue: 0,0:10:48.29,0:10:50.13,Default,,0,0,0,,{\i1}And upon reaching this state,{\i0}
+Dialogue: 0,0:10:51.59,0:10:53.88,Default,,0,0,0,,{\i1}I no longer needed a brush.{\i0}
+Dialogue: 0,0:10:55.01,0:10:56.35,Default,,0,0,0,,{\i1}It's just the same{\i0}
+Dialogue: 0,0:10:58.18,0:11:00.10,Default,,0,0,0,,{\i1}for swords as well.{\i0}
+Dialogue: 0,0:11:02.72,0:11:05.10,Default,,0,0,0,,{\i1}They will become unnecessary.{\i0}
+Dialogue: 0,0:11:05.19,0:11:06.40,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:11:08.81,0:11:10.52,Default,,0,0,0,,[Yujiro] My last name's Hanma.
+Dialogue: 0,0:11:10.61,0:11:13.03,Default,,0,0,0,,And my first name's Yujiro.
+Dialogue: 0,0:11:13.11,0:11:16.45,Default,,0,0,0,,Otherwise known as\N"The Strongest Creature on Earth."
+Dialogue: 0,0:11:17.03,0:11:18.28,Default,,0,0,0,,So they say.
+Dialogue: 0,0:11:18.37,0:11:20.04,Default,,0,0,0,,Huh.
+Dialogue: 0,0:11:20.70,0:11:23.54,Default,,0,0,0,,You are strong, Yujiro Hanma.
+Dialogue: 0,0:11:24.25,0:11:25.79,Default,,0,0,0,,[chuckles] Look at this.
+Dialogue: 0,0:11:25.87,0:11:27.29,Default,,0,0,0,,[dramatic music stab]
+Dialogue: 0,0:11:28.21,0:11:30.34,Default,,0,0,0,,In order to deliver\Nthat kick to the groin,
+Dialogue: 0,0:11:30.42,0:11:31.80,Default,,0,0,0,,I had to let you wound me.
+Dialogue: 0,0:11:31.88,0:11:35.13,Default,,0,0,0,,You're strong too.\NYou live up to your reputation.
+Dialogue: 0,0:11:35.22,0:11:37.56,Default,,0,0,0,,Nah, you might be stronger.
+Dialogue: 0,0:11:38.51,0:11:40.05,Default,,0,0,0,,My reputation?
+Dialogue: 0,0:11:40.14,0:11:43.06,Default,,0,0,0,,So people have been talking about me\Nfor 400 years?
+Dialogue: 0,0:11:43.72,0:11:45.81,Default,,0,0,0,,{\an8}That's a thought that I can enjoy.
+Dialogue: 0,0:11:46.64,0:11:47.81,Default,,0,0,0,,I understand
+Dialogue: 0,0:11:47.89,0:11:50.81,Default,,0,0,0,,this is the most powerful man\Nin the world.
+Dialogue: 0,0:11:50.90,0:11:52.86,Default,,0,0,0,,Isn't that right, Tokugawa?
+Dialogue: 0,0:11:53.86,0:11:56.82,Default,,0,0,0,,Yes, Musashi, that's exactly who he is.
+Dialogue: 0,0:11:56.90,0:12:00.11,Default,,0,0,0,,The man who you see\Nstanding before you now
+Dialogue: 0,0:12:00.20,0:12:03.33,Default,,0,0,0,,represents the "highest peak of strength"\Nin all the world.
+Dialogue: 0,0:12:05.91,0:12:07.83,Default,,0,0,0,,[sheathing sword]
+Dialogue: 0,0:12:11.75,0:12:12.67,Default,,0,0,0,,Huh?
+Dialogue: 0,0:12:14.21,0:12:16.13,Default,,0,0,0,,[Musashi] I'm returning these to you.
+Dialogue: 0,0:12:18.13,0:12:19.59,Default,,0,0,0,,[Tokugawa] Oh…
+Dialogue: 0,0:12:21.68,0:12:23.06,Default,,0,0,0,,I'm lucky.
+Dialogue: 0,0:12:23.14,0:12:26.44,Default,,0,0,0,,An opportunity for progress\Nhas landed right in my lap!
+Dialogue: 0,0:12:27.89,0:12:30.60,Default,,0,0,0,,I'm still in some pain, but I can fight.
+Dialogue: 0,0:12:33.90,0:12:34.86,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:12:36.44,0:12:40.11,Default,,0,0,0,,[Yujiro] {\i1}As soon as he gave up his swords,{\i0}\N{\i1}his aura only increased.{\i0}
+Dialogue: 0,0:12:40.86,0:12:43.20,Default,,0,0,0,,{\i1}Oh, I see. He didn't give 'em up at all.{\i0}
+Dialogue: 0,0:12:46.20,0:12:49.62,Default,,0,0,0,,[Musashi] {\i1}I don't need a large sword{\i0}\N{\i1}or a small one.{\i0}
+Dialogue: 0,0:12:49.71,0:12:51.88,Default,,0,0,0,,{\i1}That is the way of my Niten Ichi-ryu.{\i0}
+Dialogue: 0,0:12:55.21,0:12:56.38,Default,,0,0,0,,[slicing]
+Dialogue: 0,0:12:56.46,0:12:57.88,Default,,0,0,0,,[uneasy groaning]
+Dialogue: 0,0:12:58.63,0:13:00.38,Default,,0,0,0,,{\i1}He's just as deadly without them!{\i0}
+Dialogue: 0,0:13:00.47,0:13:02.14,Default,,0,0,0,,[Musashi] {\i1}This is auspicious, indeed.{\i0}
+Dialogue: 0,0:13:02.72,0:13:04.89,Default,,0,0,0,,{\i1}He will bring it to fruition.{\i0}
+Dialogue: 0,0:13:05.47,0:13:08.64,Default,,0,0,0,,{\i1}The completion of Niten Ichi-ryu is here!{\i0}
+Dialogue: 0,0:13:08.73,0:13:11.15,Default,,0,0,0,,I understand what's going on.
+Dialogue: 0,0:13:11.23,0:13:13.77,Default,,0,0,0,,You're close\Nto not needing physical swords.
+Dialogue: 0,0:13:13.86,0:13:15.40,Default,,0,0,0,,That's why you use two.
+Dialogue: 0,0:13:16.48,0:13:17.90,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:13:17.98,0:13:19.73,Default,,0,0,0,,[slicing]
+Dialogue: 0,0:13:20.49,0:13:21.91,Default,,0,0,0,,[all gasping]
+Dialogue: 0,0:13:22.70,0:13:23.91,Default,,0,0,0,,Motobe!
+Dialogue: 0,0:13:23.99,0:13:25.66,Default,,0,0,0,,- [Tokugawa screams]\N- Who is this?
+Dialogue: 0,0:13:28.29,0:13:30.17,Default,,0,0,0,,[Yujiro grunts] You bastard!
+Dialogue: 0,0:13:31.75,0:13:33.42,Default,,0,0,0,,What do you think you're doing?!
+Dialogue: 0,0:13:33.50,0:13:34.96,Default,,0,0,0,,[ominous music playing]
+Dialogue: 0,0:13:36.50,0:13:39.92,Default,,0,0,0,,How dare you try to protect\Nsomeone like me?!
+Dialogue: 0,0:13:41.51,0:13:42.43,Default,,0,0,0,,[Tokugawa] Wait!
+Dialogue: 0,0:13:42.51,0:13:45.18,Default,,0,0,0,,All right. That's enough, Yujiro.
+Dialogue: 0,0:13:45.26,0:13:47.93,Default,,0,0,0,,Now you're trying to get in my way?
+Dialogue: 0,0:13:48.01,0:13:49.68,Default,,0,0,0,,Wait! Stop, stop!
+Dialogue: 0,0:13:49.77,0:13:51.94,Default,,0,0,0,,Please calm yourself, Yujiro.
+Dialogue: 0,0:13:52.02,0:13:54.44,Default,,0,0,0,,Can't you see\NMotobe jumped in to stop this?
+Dialogue: 0,0:13:55.23,0:13:57.44,Default,,0,0,0,,And look at what happened to him!
+Dialogue: 0,0:13:58.28,0:14:00.53,Default,,0,0,0,,I'm the last person\Nwho wants to admit this,
+Dialogue: 0,0:14:00.61,0:14:04.66,Default,,0,0,0,,but this match has been rendered invalid.
+Dialogue: 0,0:14:11.58,0:14:13.83,Default,,0,0,0,,[dazed grunting]
+Dialogue: 0,0:14:15.21,0:14:16.34,Default,,0,0,0,,Huh?
+Dialogue: 0,0:14:18.42,0:14:19.34,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:14:19.42,0:14:21.92,Default,,0,0,0,,[slicing]
+Dialogue: 0,0:14:23.84,0:14:26.01,Default,,0,0,0,,- [Tokugawa] You're awake.\N- Huh?
+Dialogue: 0,0:14:26.93,0:14:29.85,Default,,0,0,0,,[Tokugawa] You did\Nsomething awfully extreme.
+Dialogue: 0,0:14:29.93,0:14:31.43,Default,,0,0,0,,Where are they now?
+Dialogue: 0,0:14:31.52,0:14:34.36,Default,,0,0,0,,I'm not really sure,\Nbut they left the estate together.
+Dialogue: 0,0:14:35.81,0:14:37.23,Default,,0,0,0,,Is that so?
+Dialogue: 0,0:14:38.32,0:14:40.86,Default,,0,0,0,,Yes, I'll admit that it was extreme,
+Dialogue: 0,0:14:40.94,0:14:42.40,Default,,0,0,0,,but, Tokugawa,
+Dialogue: 0,0:14:42.49,0:14:45.20,Default,,0,0,0,,if I hadn't stepped in\Nand stopped them when I did,
+Dialogue: 0,0:14:45.28,0:14:47.74,Default,,0,0,0,,the Ogre likely would have been cut down.
+Dialogue: 0,0:14:47.82,0:14:48.65,Default,,0,0,0,,[Tokugawa] Hmm.
+Dialogue: 0,0:14:48.74,0:14:50.24,Default,,0,0,0,,- [Motobe] Unfortunately…\N- Hmm?
+Dialogue: 0,0:14:50.33,0:14:54.00,Default,,0,0,0,,…everyone's understanding\Nof marital arts is far too shallow.
+Dialogue: 0,0:14:54.08,0:14:56.33,Default,,0,0,0,,Huh. So?
+Dialogue: 0,0:14:57.50,0:15:00.50,Default,,0,0,0,,So I, Izo Motobe, have come to help you.
+Dialogue: 0,0:15:03.26,0:15:05.26,Default,,0,0,0,,I don't really know how you could help.
+Dialogue: 0,0:15:05.34,0:15:06.51,Default,,0,0,0,,Watch out!
+Dialogue: 0,0:15:06.59,0:15:08.76,Default,,0,0,0,,- [slicing]\N- [Tokugawa yells]
+Dialogue: 0,0:15:08.85,0:15:13.52,Default,,0,0,0,,[Motobe] In the next match,\Nit'll be I who cuts down Musashi.
+Dialogue: 0,0:15:15.10,0:15:18.48,Default,,0,0,0,,[narrator] {\i1}Their outfits alone{\i0}\N{\i1}were not enough to attract attention.{\i0}
+Dialogue: 0,0:15:19.11,0:15:23.78,Default,,0,0,0,,{\i1}No, it was their individuality,{\i0}\N{\i1}their presence, their auras.{\i0}
+Dialogue: 0,0:15:23.86,0:15:26.53,Default,,0,0,0,,{\i1}It was impossible not to notice them,{\i0}
+Dialogue: 0,0:15:26.61,0:15:29.24,Default,,0,0,0,,{\i1}and so they both stood out from the crowd.{\i0}
+Dialogue: 0,0:15:29.32,0:15:31.61,Default,,0,0,0,,{\i1}Particularly since they were together.{\i0}
+Dialogue: 0,0:15:32.12,0:15:35.79,Default,,0,0,0,,Yujiro Hanma, are you a famous person?
+Dialogue: 0,0:15:36.50,0:15:38.54,Default,,0,0,0,,Everyone seems interested in you.
+Dialogue: 0,0:15:39.17,0:15:41.80,Default,,0,0,0,,The people in front of us\Ncan't hide their stares,
+Dialogue: 0,0:15:41.88,0:15:44.30,Default,,0,0,0,,and those behind us\Nhave turned around to look.
+Dialogue: 0,0:15:44.38,0:15:45.34,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:15:45.84,0:15:47.38,Default,,0,0,0,,I think you're part of it.
+Dialogue: 0,0:15:48.64,0:15:50.85,Default,,0,0,0,,[narrator] {\i1}It was simply too astonishing.{\i0}
+Dialogue: 0,0:15:51.89,0:15:54.31,Default,,0,0,0,,[Tokugawa] All right, I understand.
+Dialogue: 0,0:15:54.93,0:15:57.56,Default,,0,0,0,,You are a practitioner\Nof ancient martial arts,
+Dialogue: 0,0:15:57.64,0:16:00.02,Default,,0,0,0,,so you want to be the next\Nto fight Musashi.
+Dialogue: 0,0:16:00.52,0:16:04.07,Default,,0,0,0,,But even more, you think\Nyou can cut down the master swordsman.
+Dialogue: 0,0:16:04.15,0:16:05.99,Default,,0,0,0,,Is that out of the question?
+Dialogue: 0,0:16:06.07,0:16:09.57,Default,,0,0,0,,A match\Nbetween Musashi Miyamoto and myself?
+Dialogue: 0,0:16:10.53,0:16:12.32,Default,,0,0,0,,I think it's a good idea.
+Dialogue: 0,0:16:12.41,0:16:15.33,Default,,0,0,0,,I imagine it would be\Nan interesting battle.
+Dialogue: 0,0:16:15.41,0:16:16.66,Default,,0,0,0,,[Tokugawa] Hmm.
+Dialogue: 0,0:16:20.08,0:16:21.87,Default,,0,0,0,,It makes no difference to me if--
+Dialogue: 0,0:16:21.96,0:16:23.84,Default,,0,0,0,,- [Motobe] Don't lie to me!\N- Huh?
+Dialogue: 0,0:16:23.92,0:16:26.63,Default,,0,0,0,,"Motobe, quit running your mouth."
+Dialogue: 0,0:16:26.72,0:16:28.64,Default,,0,0,0,,"Know your place, Izo!"
+Dialogue: 0,0:16:29.30,0:16:31.30,Default,,0,0,0,,I know that's what you want to say.
+Dialogue: 0,0:16:31.39,0:16:33.98,Default,,0,0,0,,I don't know about that. I, um…
+Dialogue: 0,0:16:34.06,0:16:38.57,Default,,0,0,0,,If anyone has a problem,\Nthen they can come and face me directly.
+Dialogue: 0,0:16:39.06,0:16:42.06,Default,,0,0,0,,If someone comes to you\Nand says that I'm not strong enough,
+Dialogue: 0,0:16:42.15,0:16:44.74,Default,,0,0,0,,then we'll test their theory in battle.
+Dialogue: 0,0:16:45.40,0:16:46.48,Default,,0,0,0,,One stipulation,
+Dialogue: 0,0:16:47.24,0:16:50.24,Default,,0,0,0,,everything is permissible,\Nexcept the use of weapons.
+Dialogue: 0,0:16:50.32,0:16:53.24,Default,,0,0,0,,I have no need for such a paltry rule.
+Dialogue: 0,0:16:53.32,0:16:55.03,Default,,0,0,0,,Everything is allowed.
+Dialogue: 0,0:16:55.12,0:16:58.75,Default,,0,0,0,,Acquired knowledge, skills, tools,
+Dialogue: 0,0:16:59.33,0:17:01.12,Default,,0,0,0,,and of course, weaponry.
+Dialogue: 0,0:17:01.21,0:17:03.76,Default,,0,0,0,,From projectiles to smoke bombs,
+Dialogue: 0,0:17:03.84,0:17:07.51,Default,,0,0,0,,I want them to be prepared\Nfor that kind of fight.
+Dialogue: 0,0:17:07.59,0:17:09.55,Default,,0,0,0,,[narrator] {\i1}It was at that moment,{\i0}
+Dialogue: 0,0:17:09.63,0:17:13.05,Default,,0,0,0,,{\i1}Mitsunari would later acknowledge{\i0}\Nthat {\i1}was when he decided.{\i0}
+Dialogue: 0,0:17:13.85,0:17:16.02,Default,,0,0,0,,[Tokugawa] {\i1}Motobe is a fit challenger!{\i0}
+Dialogue: 0,0:17:24.23,0:17:25.52,Default,,0,0,0,,[gulps] Mm!
+Dialogue: 0,0:17:25.61,0:17:27.03,Default,,0,0,0,,A strong one.
+Dialogue: 0,0:17:27.11,0:17:28.78,Default,,0,0,0,,It is whiskey.
+Dialogue: 0,0:17:30.57,0:17:32.78,Default,,0,0,0,,- Mm.\N- [Musashi] No, I mean that man.
+Dialogue: 0,0:17:35.28,0:17:36.66,Default,,0,0,0,,Izo's practical.
+Dialogue: 0,0:17:37.24,0:17:39.45,Default,,0,0,0,,Yes, that he is,
+Dialogue: 0,0:17:39.95,0:17:41.91,Default,,0,0,0,,but I am enjoying the drink as well.
+Dialogue: 0,0:17:42.67,0:17:43.88,Default,,0,0,0,,Oh? Oh!
+Dialogue: 0,0:17:44.96,0:17:47.13,Default,,0,0,0,,[Yujiro] The legends say\Nyou couldn't drink.
+Dialogue: 0,0:17:47.21,0:17:48.29,Default,,0,0,0,,[Musashi] Couldn't drink?
+Dialogue: 0,0:17:48.88,0:17:51.05,Default,,0,0,0,,I'd say you have good taste in booze.
+Dialogue: 0,0:17:51.13,0:17:54.55,Default,,0,0,0,,Motobe seems willing\Nto use any means available.
+Dialogue: 0,0:17:54.64,0:17:56.56,Default,,0,0,0,,[intriguing music playing]
+Dialogue: 0,0:17:56.64,0:17:57.64,Default,,0,0,0,,[Musashi] And to be fair,
+Dialogue: 0,0:17:57.72,0:18:00.31,Default,,0,0,0,,compared to some of the others\NI've fought here…
+Dialogue: 0,0:18:00.93,0:18:01.93,Default,,0,0,0,,[sighs quizzically]
+Dialogue: 0,0:18:02.02,0:18:03.81,Default,,0,0,0,,…he has quite the arsenal.
+Dialogue: 0,0:18:08.48,0:18:10.07,Default,,0,0,0,,A varied one at that.
+Dialogue: 0,0:18:10.86,0:18:12.82,Default,,0,0,0,,And there was proof of that today.
+Dialogue: 0,0:18:13.78,0:18:16.91,Default,,0,0,0,,He kept them hidden, but you saw them.
+Dialogue: 0,0:18:17.95,0:18:21.83,Default,,0,0,0,,[Musashi] {\i1}Yes, concealed weapons.{\i0}\N{\i1}He had them all over his person.{\i0}
+Dialogue: 0,0:18:23.67,0:18:25.09,Default,,0,0,0,,[Yujiro] Hmm.
+Dialogue: 0,0:18:25.17,0:18:27.17,Default,,0,0,0,,It worked out for him.
+Dialogue: 0,0:18:27.25,0:18:28.33,Default,,0,0,0,,Worked out how?
+Dialogue: 0,0:18:29.21,0:18:31.59,Default,,0,0,0,,[Yujiro] This was an unexpected twist.
+Dialogue: 0,0:18:31.67,0:18:36.76,Default,,0,0,0,,{\i1}He spent years mastering dead techniques{\i0}\N{\i1}and ancient weapons.{\i0}
+Dialogue: 0,0:18:36.85,0:18:38.85,Default,,0,0,0,,{\i1}It all seemed like a waste.{\i0}
+Dialogue: 0,0:18:38.93,0:18:41.56,Default,,0,0,0,,{\i1}Even now, weapons like swords and spears,{\i0}
+Dialogue: 0,0:18:41.64,0:18:44.23,Default,,0,0,0,,{\i1}they're viewed{\i0}\N{\i1}as valuable cultural assets,{\i0}
+Dialogue: 0,0:18:44.31,0:18:45.73,Default,,0,0,0,,{\i1}but smoke bombs?{\i0}
+Dialogue: 0,0:18:45.81,0:18:48.23,Default,,0,0,0,,{\i1}Grappling hooks? Weighted chains?{\i0}
+Dialogue: 0,0:18:48.82,0:18:51.61,Default,,0,0,0,,His tools and techniques, ninjutsu…
+Dialogue: 0,0:18:52.19,0:18:54.23,Default,,0,0,0,,When the hell was he going to use that?
+Dialogue: 0,0:18:55.16,0:18:58.20,Default,,0,0,0,,Even in my era,\Nthere were a few opportunities.
+Dialogue: 0,0:18:58.28,0:19:01.12,Default,,0,0,0,,A martial art that I thought was useless,
+Dialogue: 0,0:19:01.20,0:19:03.37,Default,,0,0,0,,but now, an opponent has appeared
+Dialogue: 0,0:19:03.45,0:19:06.62,Default,,0,0,0,,on whom he can use\Nevery one of those talents.
+Dialogue: 0,0:19:06.71,0:19:09.88,Default,,0,0,0,,Skills that should have been\Nburied in obscurity
+Dialogue: 0,0:19:09.96,0:19:11.38,Default,,0,0,0,,come to light again.
+Dialogue: 0,0:19:12.09,0:19:13.59,Default,,0,0,0,,It's all thanks to you.
+Dialogue: 0,0:19:15.55,0:19:16.63,Default,,0,0,0,,Huh.
+Dialogue: 0,0:19:18.09,0:19:20.63,Default,,0,0,0,,You're a kinder man than I expected.
+Dialogue: 0,0:19:24.60,0:19:25.64,Default,,0,0,0,,Well, now.
+Dialogue: 0,0:19:25.73,0:19:28.40,Default,,0,0,0,,[man] It's been a while hasn't it, Sensei?
+Dialogue: 0,0:19:29.11,0:19:31.15,Default,,0,0,0,,Your words were full of resolve.
+Dialogue: 0,0:19:31.23,0:19:33.02,Default,,0,0,0,,So, you were listening?
+Dialogue: 0,0:19:33.11,0:19:34.15,Default,,0,0,0,,[man] Yes, sir.
+Dialogue: 0,0:19:34.24,0:19:36.16,Default,,0,0,0,,I was hiding in the attic.
+Dialogue: 0,0:19:36.24,0:19:39.41,Default,,0,0,0,,I had a feeling that it was you.\NGood work, Gaia.
+Dialogue: 0,0:19:39.49,0:19:41.91,Default,,0,0,0,,MOTOBE-RYU JUJUTSU
+Dialogue: 0,0:19:41.99,0:19:43.91,Default,,0,0,0,,[intriguing music playing]
+Dialogue: 0,0:19:44.00,0:19:46.75,Default,,0,0,0,,[Gaia] I've been to this dojo\Nmany times before,
+Dialogue: 0,0:19:46.83,0:19:48.42,Default,,0,0,0,,but every time I come back,
+Dialogue: 0,0:19:48.50,0:19:52.17,Default,,0,0,0,,my heart beats in my chest\Nlike a child at play.
+Dialogue: 0,0:19:53.42,0:19:55.17,Default,,0,0,0,,[Motobe] I take it you like weapons?
+Dialogue: 0,0:19:55.26,0:19:57.72,Default,,0,0,0,,They're so cool. All of them.
+Dialogue: 0,0:19:57.80,0:20:00.35,Default,,0,0,0,,[laughs] You think they're cool?
+Dialogue: 0,0:20:00.43,0:20:01.68,Default,,0,0,0,,Weapons are amazing!
+Dialogue: 0,0:20:02.56,0:20:05.77,Default,,0,0,0,,Their shape and form perfectly match\Ntheir intended purpose.
+Dialogue: 0,0:20:06.27,0:20:08.69,Default,,0,0,0,,A tool that is the essence of necessity.
+Dialogue: 0,0:20:09.40,0:20:12.20,Default,,0,0,0,,The idea of requirement made physical.
+Dialogue: 0,0:20:12.27,0:20:15.02,Default,,0,0,0,,A weapon's form is its function.
+Dialogue: 0,0:20:15.61,0:20:17.45,Default,,0,0,0,,That's what makes them cool.
+Dialogue: 0,0:20:17.53,0:20:21.20,Default,,0,0,0,,You're right, Gaia.\NAnd {\i1}I'm {\i0}still excited by this dojo.
+Dialogue: 0,0:20:22.83,0:20:24.58,Default,,0,0,0,,You're amazing, Sensei.
+Dialogue: 0,0:20:24.66,0:20:27.83,Default,,0,0,0,,A dojo you come to every day\Nstill excites you.
+Dialogue: 0,0:20:27.91,0:20:30.20,Default,,0,0,0,,That's what makes you, Motobe.
+Dialogue: 0,0:20:30.88,0:20:32.55,Default,,0,0,0,,It's what makes you a genius.
+Dialogue: 0,0:20:33.88,0:20:36.34,Default,,0,0,0,,[Motobe] This is just my toy box,\Nthis dojo.
+Dialogue: 0,0:20:37.01,0:20:39.68,Default,,0,0,0,,And also, it's a safe space.
+Dialogue: 0,0:20:39.76,0:20:41.51,Default,,0,0,0,,What do you mean, "a safe space"?
+Dialogue: 0,0:20:42.01,0:20:46.60,Default,,0,0,0,,We have rules,\Nand discipline, and common sense.
+Dialogue: 0,0:20:46.68,0:20:50.10,Default,,0,0,0,,I assure you\Nit's a much safer place than out there.
+Dialogue: 0,0:20:50.19,0:20:52.19,Default,,0,0,0,,But while we're here, Gaia,
+Dialogue: 0,0:20:52.69,0:20:54.40,Default,,0,0,0,,it's been far too long.
+Dialogue: 0,0:20:54.48,0:20:56.11,Default,,0,0,0,,How about a sparring session?
+Dialogue: 0,0:20:56.19,0:20:58.11,Default,,0,0,0,,[Gaia gasps softly]
+Dialogue: 0,0:20:59.45,0:21:00.79,Default,,0,0,0,,Sensei,
+Dialogue: 0,0:21:01.41,0:21:04.62,Default,,0,0,0,,turns out the dojo's not\Na safe space after all.
+Dialogue: 0,0:21:05.74,0:21:09.24,Default,,0,0,0,,- ["Mountain Top" by Novel core playing]\N- [lyrics in Japanese]
+Dialogue: 0,0:22:18.15,0:22:19.28,Default,,0,0,0,,{\an8}[in English] {\i1}♪ Yeah ♪{\i0}
+Dialogue: 0,0:22:19.36,0:22:21.99,Default,,0,0,0,,{\an8}{\i1}♪ Yeah, yeah ♪{\i0}
+Dialogue: 0,0:22:22.49,0:22:24.66,Default,,0,0,0,,{\an8}{\i1}♪ I'm on the mountaintop, yeah ♪{\i0}
+Dialogue: 0,0:22:25.49,0:22:27.99,Default,,0,0,0,,{\an8}{\i1}♪ Yeah, yeah ♪{\i0}
+Dialogue: 0,0:22:28.53,0:22:30.70,Default,,0,0,0,,{\an8}{\i1}♪ I'm on the mountaintop, yeah ♪{\i0}
+Dialogue: 0,0:22:33.08,0:22:35.12,Default,,0,0,0,,[music fades]
